@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
-import { ArrowLeft, Terminal } from 'lucide-react'
+import { ArrowLeft } from 'lucide-react'
 import { Button } from '../components/ui/Button'
 import { TerminalPanel, TerminalLine, TerminalCursor } from '../components/ui/TerminalPanel'
 import { scaleIn } from '../animations/variants'

@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { ChevronDown, ExternalLink, ArrowRight, GraduationCap, Building2 } from 'lucide-react'
+import { ChevronDown, ArrowRight, GraduationCap } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { SectionLabel } from '../components/ui/SectionLabel'
 import { Badge } from '../components/ui/Badge'

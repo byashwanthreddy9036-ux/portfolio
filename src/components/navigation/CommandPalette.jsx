@@ -139,7 +139,7 @@ export function CommandPalette({ open, onClose }) {
                         <div className="px-4 py-1.5">
                           <span className="font-mono text-[10px] text-text-muted tracking-widest uppercase">Navigation</span>
                         </div>
-                        {filtered.filter(c => c.type === 'navigate').map((cmd, i) => (
+                        {filtered.filter(c => c.type === 'navigate').map((cmd) => (
                           <CommandItem
                             key={cmd.id}
                             cmd={cmd}

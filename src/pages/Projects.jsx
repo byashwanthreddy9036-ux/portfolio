@@ -1,10 +1,8 @@
 import { motion } from 'framer-motion'
 import { ExternalLink, ArrowRight, Clock, Layers, Lock } from "lucide-react"
 import { GithubIcon as Github } from "../assets/icons/SocialIcons"
-import { Link } from 'react-router-dom'
 import { SectionLabel } from '../components/ui/SectionLabel'
 import { Badge } from '../components/ui/Badge'
-import { Button } from '../components/ui/Button'
 import { projects, comingSoon } from '../data/projects'
 import { staggerContainer, staggerItem, scaleIn } from '../animations/variants'
 

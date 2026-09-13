@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { ArrowRight, Mail, Download, Terminal, Server, Shield, Zap, GitBranch, Box, Activity } from "lucide-react"
+import { ArrowRight, Mail, Download } from "lucide-react"
 import { GithubIcon as Github, LinkedinIcon as Linkedin } from "../assets/icons/SocialIcons"
 import { Link } from 'react-router-dom'
 import { profile } from '../data/profile'
@@ -10,16 +10,7 @@ import { Badge } from '../components/ui/Badge'
 import { StatusDot } from '../components/ui/StatusDot'
 import { SectionLabel } from '../components/ui/SectionLabel'
 import { TerminalPanel, TerminalLine, TerminalCursor } from '../components/ui/TerminalPanel'
-import { staggerContainer, staggerItem, heroText, fadeUp, scaleIn } from '../animations/variants'
-
-const iconMap = {
-  shield:     Shield,
-  server:     Server,
-  zap:        Zap,
-  'git-branch': GitBranch,
-  box:        Box,
-  activity:   Activity,
-}
+import { staggerContainer, staggerItem, heroText, scaleIn } from '../animations/variants'
 
 const systemMetrics = [
   { label: 'Internships',        value: '3',     unit: 'completed' },
@@ -292,7 +283,7 @@ export default function Home() {
           </motion.div>
 
           <div className="space-y-4">
-            {experiences.map((exp, i) => (
+            {experiences.map((exp) => (
               <motion.div
                 key={exp.id}
                 variants={staggerItem}

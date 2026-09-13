@@ -2,10 +2,8 @@ import { motion } from 'framer-motion'
 import { Server, Shield, Box, GitBranch, Zap, Activity, ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { SectionLabel } from '../components/ui/SectionLabel'
-import { Badge } from '../components/ui/Badge'
 import { Button } from '../components/ui/Button'
 import { skillCategories, coreStrengths } from '../data/skills'
-import { profile } from '../data/profile'
 import { staggerContainer, staggerItem, fadeUp } from '../animations/variants'
 
 const iconMap = {
@@ -231,7 +229,7 @@ export default function About() {
         </motion.div>
 
         <div className="space-y-3">
-          {skillCategories.map((cat, i) => (
+          {skillCategories.map((cat) => (
             <motion.div
               key={cat.id}
               variants={staggerItem}

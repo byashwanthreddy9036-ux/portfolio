@@ -1,10 +1,9 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
-import { ArrowRight, Clock, Tag, BookOpen, PenTool } from 'lucide-react'
+import { ArrowRight, Clock, BookOpen, PenTool } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { SectionLabel } from '../components/ui/SectionLabel'
 import { Badge } from '../components/ui/Badge'
-import { Button } from '../components/ui/Button'
 import { notes } from '../data/notes'
 import { staggerContainer, staggerItem, scaleIn } from '../animations/variants'
 
